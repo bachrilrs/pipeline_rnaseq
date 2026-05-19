@@ -1,0 +1,6 @@
+Setting the index via positional argument will be deprecated in a future release. Please use -x option instead.
+# reads processed: 870645
+# reads with at least one alignment: 839961 (96.48%)
+# reads that failed to align: 30684 (3.52%)
+# reads with alignments sampled due to -M: 315579 (36.25%)
+Reported 839961 alignments
